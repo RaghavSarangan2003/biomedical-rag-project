@@ -1,0 +1,142 @@
+[
+  {
+    "id": "pmid_001",
+    "title": "EGFR as a therapeutic target in non-small cell lung cancer",
+    "abstract": "Epidermal growth factor receptor (EGFR) is one of the most extensively studied oncology targets. Activating mutations in EGFR, particularly exon 19 deletions and the L858R point mutation in exon 21, are found in approximately 15% of non-small cell lung cancer (NSCLC) patients in Western populations and up to 50% in East Asian populations. These mutations confer sensitivity to EGFR tyrosine kinase inhibitors (TKIs) such as erlotinib, gefitinib, and osimertinib. Despite initial responses, acquired resistance develops in most patients, commonly through the T790M secondary mutation, which is targeted by third-generation TKIs.",
+    "source": "Journal of Clinical Oncology",
+    "year": 2022
+  },
+  {
+    "id": "pmid_002",
+    "title": "TP53 mutations in human cancers: functional consequences and clinical relevance",
+    "abstract": "TP53 is the most frequently mutated gene in human cancers, altered in approximately 50% of all malignancies. The p53 protein functions as a transcription factor that activates genes involved in cell cycle arrest, apoptosis, and DNA repair. Loss-of-function mutations in TP53 impair these tumour suppressive functions, allowing cells to bypass normal checkpoints. Gain-of-function mutations confer additional oncogenic properties. Targeting mutant p53 has proven challenging, though recent approaches including reactivation of p53 folding and degradation of mutant p53 via proteolysis-targeting chimeras (PROTACs) show promise.",
+    "source": "Nature Reviews Cancer",
+    "year": 2023
+  },
+  {
+    "id": "pmid_003",
+    "title": "KRAS oncogene: from undruggable to targeted therapy",
+    "abstract": "KRAS is the most commonly mutated oncogene in human cancer, with mutations found in approximately 25% of all tumours. The G12C mutation, present in roughly 13% of NSCLC and 3% of colorectal cancers, has been successfully targeted by covalent inhibitors such as sotorasib and adagrasib, which exploit the unique cysteine residue in the mutant protein. The development of these inhibitors represented a major breakthrough after decades of failed attempts to drug the RAS family. Resistance mechanisms include secondary KRAS mutations, amplification, and bypass signalling through RTK activation.",
+    "source": "Cell",
+    "year": 2023
+  },
+  {
+    "id": "pmid_004",
+    "title": "BRCA1 and BRCA2 in DNA damage repair and cancer susceptibility",
+    "abstract": "BRCA1 and BRCA2 are tumour suppressor genes whose protein products play critical roles in homologous recombination (HR) repair of double-strand DNA breaks. Germline pathogenic variants in BRCA1/2 confer elevated lifetime risks of breast, ovarian, prostate, and pancreatic cancers. Somatic BRCA1/2 mutations are also found in sporadic tumours. HR-deficient tumours are sensitive to PARP inhibitors, which exploit synthetic lethality — the concept that simultaneous loss of two DNA repair pathways is lethal to cells. Olaparib, rucaparib, niraparib, and talazoparib are approved PARP inhibitors for BRCA-mutated cancers.",
+    "source": "New England Journal of Medicine",
+    "year": 2021
+  },
+  {
+    "id": "pmid_005",
+    "title": "PD-L1 and PD-1: immune checkpoint targets in solid tumours",
+    "abstract": "The programmed death-ligand 1 (PD-L1) and its receptor PD-1 form a critical immune checkpoint axis exploited by tumours to evade immune surveillance. PD-L1 is expressed on tumour cells and antigen-presenting cells; binding to PD-1 on T cells suppresses anti-tumour immune responses. Blockade of this axis using monoclonal antibodies including pembrolizumab, nivolumab, and atezolizumab has produced durable responses across multiple tumour types including melanoma, NSCLC, and urothelial carcinoma. PD-L1 expression is used as a predictive biomarker, though response is observed in PD-L1-negative tumours as well.",
+    "source": "Immunity",
+    "year": 2022
+  },
+  {
+    "id": "pmid_006",
+    "title": "HER2 amplification and targeted therapy in breast and gastric cancer",
+    "abstract": "HER2 (ERBB2) amplification or overexpression occurs in approximately 20% of breast cancers and 15-20% of gastric cancers and defines a clinically and molecularly distinct subtype. Trastuzumab, a monoclonal antibody targeting the extracellular domain of HER2, was the first approved HER2-targeted therapy and substantially improved outcomes in HER2-positive breast cancer. Subsequent agents including pertuzumab, lapatinib, neratinib, and the antibody-drug conjugate trastuzumab deruxtecan (T-DXd) have further expanded the therapeutic arsenal. T-DXd also shows activity in HER2-low tumours, expanding the eligible population.",
+    "source": "Journal of Clinical Oncology",
+    "year": 2023
+  },
+  {
+    "id": "pmid_007",
+    "title": "IDH1 and IDH2 mutations in glioma and AML: biology and therapeutic targeting",
+    "abstract": "Isocitrate dehydrogenase (IDH) 1 and 2 mutations are among the most common genetic alterations in lower-grade gliomas and secondary glioblastoma, occurring in over 70% of these tumours, and are found in approximately 20% of acute myeloid leukaemia (AML) cases. Mutant IDH enzymes produce the oncometabolite 2-hydroxyglutarate (2-HG), which competitively inhibits alpha-ketoglutarate-dependent dioxygenases, leading to widespread epigenetic dysregulation and differentiation block. Ivosidenib (IDH1 inhibitor) and enasidenib (IDH2 inhibitor) are approved for IDH-mutant AML and have demonstrated clinical activity in glioma.",
+    "source": "Nature Medicine",
+    "year": 2022
+  },
+  {
+    "id": "pmid_008",
+    "title": "CDK4/6 inhibitors in hormone receptor-positive breast cancer",
+    "abstract": "Cyclin-dependent kinases 4 and 6 (CDK4/6) are key regulators of the G1-to-S phase transition in the cell cycle, and their activity is frequently dysregulated in oestrogen receptor-positive (ER+) breast cancer. CDK4/6 inhibitors including palbociclib, ribociclib, and abemaciclib block cell cycle progression by preventing retinoblastoma protein (Rb) phosphorylation. Combined with endocrine therapy, these agents have significantly improved progression-free and overall survival in metastatic ER+/HER2- breast cancer and have demonstrated benefit in the adjuvant setting. Resistance mechanisms include Rb loss, CDK4/6 amplification, and activation of bypass proliferative pathways.",
+    "source": "New England Journal of Medicine",
+    "year": 2023
+  },
+  {
+    "id": "pmid_009",
+    "title": "VEGF and angiogenesis inhibition in solid tumour therapy",
+    "abstract": "Vascular endothelial growth factor (VEGF) is a key mediator of tumour angiogenesis, driving the formation of new blood vessels that sustain tumour growth and facilitate metastasis. Bevacizumab, a monoclonal antibody targeting VEGF-A, was the first approved anti-angiogenic agent and demonstrated benefit across colorectal, lung, and ovarian cancers. Small molecule tyrosine kinase inhibitors targeting VEGFR including sunitinib, pazopanib, and axitinib are approved in renal cell carcinoma. The benefit of anti-VEGF therapy is limited by adaptive resistance through alternative pro-angiogenic pathways and tumour microenvironment remodelling.",
+    "source": "Cancer Cell",
+    "year": 2021
+  },
+  {
+    "id": "pmid_010",
+    "title": "MYC amplification as an oncology target: challenges and emerging strategies",
+    "abstract": "MYC family oncoproteins are amplified or overexpressed in up to 70% of human cancers and drive proliferation, metabolic reprogramming, and suppression of differentiation. Despite being one of the most compelling cancer targets, direct MYC inhibition has proven extremely challenging due to the lack of a conventional small-molecule binding pocket. Indirect strategies including BET bromodomain inhibition to suppress MYC transcription, targeting MYC-MAX dimerisation, and synthetic lethality approaches exploiting MYC-driven vulnerabilities are under active investigation. Aurora B kinase and CDK inhibitors have shown particular promise as synthetic lethal partners in MYC-amplified tumours.",
+    "source": "Nature Reviews Drug Discovery",
+    "year": 2023
+  },
+  {
+    "id": "pmid_011",
+    "title": "ALK rearrangements in NSCLC and targeted therapy outcomes",
+    "abstract": "Anaplastic lymphoma kinase (ALK) gene rearrangements, most commonly EML4-ALK fusions, define a molecular subtype of NSCLC occurring in approximately 3-5% of patients. ALK-positive NSCLC typically presents in younger, never-smoker patients. ALK tyrosine kinase inhibitors including crizotinib, ceritinib, alectinib, and lorlatinib have demonstrated superior efficacy over chemotherapy. Lorlatinib, a third-generation inhibitor with broad ALK mutation coverage and CNS penetration, has become a preferred first-line agent. Resistance mechanisms include ALK kinase domain mutations, ALK amplification, and non-ALK bypass mechanisms.",
+    "source": "Journal of Thoracic Oncology",
+    "year": 2022
+  },
+  {
+    "id": "pmid_012",
+    "title": "PTEN loss and PI3K pathway activation in cancer",
+    "abstract": "Phosphatase and tensin homolog (PTEN) is a tumour suppressor that negatively regulates the PI3K/AKT/mTOR signalling pathway by dephosphorylating PIP3 to PIP2. PTEN loss or mutation occurs in a wide range of cancers including glioblastoma, prostate cancer, and endometrial cancer, leading to constitutive activation of the PI3K pathway and downstream pro-survival and proliferative signalling. PI3K inhibitors including idelalisib, copanlisib, and alpelisib (specific to PI3K-alpha) have received regulatory approval in haematologic malignancies and PIK3CA-mutated breast cancer. mTOR inhibitors everolimus and temsirolimus are approved in renal cell carcinoma and neuroendocrine tumours.",
+    "source": "Genes and Development",
+    "year": 2021
+  },
+  {
+    "id": "pmid_013",
+    "title": "RET fusions and point mutations as oncology targets",
+    "abstract": "RET (rearranged during transfection) proto-oncogene alterations including gene fusions and activating point mutations drive oncogenesis in thyroid cancer, NSCLC, and other solid tumours. RET fusions occur in approximately 1-2% of NSCLC cases and up to 70% of papillary thyroid cancers with radiation exposure history. Selpercatinib and pralsetinib are highly selective RET inhibitors approved for RET fusion-positive NSCLC and thyroid cancers, demonstrating superior selectivity and CNS activity compared to earlier multikinase inhibitors. Resistance mutations including RET G810 solvent-front mutations have been identified and are being targeted by next-generation inhibitors.",
+    "source": "Cancer Discovery",
+    "year": 2022
+  },
+  {
+    "id": "pmid_014",
+    "title": "Tumour mutational burden as a biomarker for immunotherapy response",
+    "abstract": "Tumour mutational burden (TMB) refers to the number of somatic mutations per megabase of tumour genome and serves as a proxy for neoantigen load. High TMB tumours are hypothesised to generate more immunogenic neoantigens, making them more visible to the immune system and more responsive to immune checkpoint inhibitors. Pembrolizumab received tissue-agnostic approval for high-TMB solid tumours based on the KEYNOTE-158 trial. However, the predictive utility of TMB is context-dependent and its relationship to immunotherapy response varies by tumour type, complicating its use as a universal biomarker.",
+    "source": "Nature Genetics",
+    "year": 2023
+  },
+  {
+    "id": "pmid_015",
+    "title": "FGFR alterations in bladder cancer and cholangiocarcinoma",
+    "abstract": "Fibroblast growth factor receptors (FGFRs) are receptor tyrosine kinases involved in cell proliferation, differentiation, and survival. FGFR3 mutations and fusions occur in approximately 20% of advanced urothelial carcinomas, while FGFR2 fusions are present in 15% of intrahepatic cholangiocarcinomas. Erdafitinib and infigratinib are approved FGFR inhibitors for FGFR-altered urothelial carcinoma and cholangiocarcinoma respectively. Pemigatinib is approved for FGFR2 fusion-positive cholangiocarcinoma. Resistance commonly develops through acquired FGFR gatekeeper mutations, V-type mutations, and activation of bypass signalling pathways.",
+    "source": "Journal of Clinical Investigation",
+    "year": 2022
+  },
+  {
+    "id": "pmid_016",
+    "title": "BCL-2 family proteins and apoptosis regulation in haematologic malignancies",
+    "abstract": "BCL-2 family proteins are central regulators of the intrinsic apoptotic pathway. Anti-apoptotic members including BCL-2, BCL-XL, and MCL-1 prevent cytochrome c release and caspase activation by sequestering pro-apoptotic BH3-only proteins. BCL-2 overexpression is a hallmark of chronic lymphocytic leukaemia (CLL) driven by the t(14;18) translocation in follicular lymphoma. Venetoclax, a selective BCL-2 inhibitor, has transformed the treatment of CLL and AML, achieving deep remissions including undetectable minimal residual disease. MCL-1 and BCL-XL are being pursued as targets in other haematologic and solid tumour contexts.",
+    "source": "Blood",
+    "year": 2023
+  },
+  {
+    "id": "pmid_017",
+    "title": "Artificial intelligence for cancer target identification and prioritisation",
+    "abstract": "Artificial intelligence and machine learning approaches are increasingly applied to the challenge of oncology target identification and prioritisation. Knowledge graph-based methods integrate genomic, transcriptomic, proteomic, and clinical data to identify putative targets and their supporting biological evidence. Large language models enable automated extraction and synthesis of evidence from biomedical literature at scale. Retrieval-augmented generation (RAG) architectures allow AI systems to query current literature dynamically rather than relying solely on parametric knowledge. Agentic AI systems that autonomously execute multi-step research workflows — including literature mining, pathway analysis, and target scoring — represent an emerging frontier in computational drug discovery.",
+    "source": "Nature Biotechnology",
+    "year": 2024
+  },
+  {
+    "id": "pmid_018",
+    "title": "Glioblastoma: molecular landscape and therapeutic targets",
+    "abstract": "Glioblastoma (GBM) is the most aggressive primary brain tumour with a median survival of approximately 15 months despite standard treatment. Key molecular alterations include EGFR amplification and mutation (including the EGFRvIII variant) in 57% of cases, PTEN loss in 41%, CDKN2A/B deletion in 61%, and TERT promoter mutations in 72%. IDH-wildtype GBM carries the worst prognosis. Despite extensive molecular characterisation, clinical translation of targeted therapies has been limited by tumour heterogeneity, the blood-brain barrier, and adaptive resistance. Bevacizumab improves progression-free survival but not overall survival. Tumour treating fields (TTF) combined with temozolomide modestly improve outcomes.",
+    "source": "Neuro-Oncology",
+    "year": 2023
+  },
+  {
+    "id": "pmid_019",
+    "title": "Synthetic lethality as a therapeutic strategy in cancer",
+    "abstract": "Synthetic lethality describes a genetic interaction where the simultaneous loss of two genes is lethal to a cell, while loss of either gene alone is tolerated. This concept provides a framework for selective cancer therapy: if a tumour carries a loss-of-function mutation in gene A, inhibiting gene B can selectively kill tumour cells while sparing normal cells that retain functional gene A. The BRCA-PARP inhibitor paradigm is the archetypal clinical example. Computational methods including CRISPR screens, gene expression co-dependency analysis, and network-based approaches are being used to systematically identify novel synthetic lethal interactions across cancer types, significantly expanding the targetable landscape.",
+    "source": "Cell",
+    "year": 2022
+  },
+  {
+    "id": "pmid_020",
+    "title": "CTLA-4 blockade and combination immunotherapy strategies",
+    "abstract": "Cytotoxic T-lymphocyte-associated protein 4 (CTLA-4) is an immune checkpoint receptor expressed on T cells that downregulates immune activation by competing with the co-stimulatory receptor CD28 for binding to B7 ligands on antigen-presenting cells. Ipilimumab, a monoclonal antibody blocking CTLA-4, was the first immune checkpoint inhibitor to demonstrate an overall survival benefit in metastatic melanoma. Combination of CTLA-4 and PD-1 blockade (nivolumab plus ipilimumab) produces synergistic anti-tumour activity and is approved across multiple tumour types. The combination produces higher response rates than either agent alone but also significantly increases immune-related adverse events, requiring careful patient selection and toxicity management.",
+    "source": "Science",
+    "year": 2021
+  }
+]
