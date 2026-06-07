@@ -1,15 +1,10 @@
 """
 retrieve.py — Query the ChromaDB vector store and return relevant abstracts.
 
-WHY THIS EXISTS:
-When a user asks a question, we don't send the entire corpus to the LLM.
-That would be too slow and exceed context window limits. Instead we:
 1. Embed the user's query using the same model used during ingestion
 2. Find the top-k abstracts whose embeddings are most similar to the query
 3. Return only those abstracts as context for generation
 
-This is the core insight of RAG: retrieval narrows down the relevant information
-before the LLM ever sees it, making generation faster, cheaper, and more grounded.
 """
 
 import chromadb
@@ -48,11 +43,6 @@ def retrieve(query: str, top_k: int = 3, chroma_path: str = CHROMA_DB_PATH_DEFAU
             - document: the full text that was embedded
             - metadata: title, source, year
             - distance: cosine distance (lower = more similar)
-
-    WHY cosine distance and not dot product?
-    Cosine similarity measures the angle between vectors regardless of magnitude.
-    This makes it robust to documents of different lengths, which matters here
-    because abstracts vary in word count.
     """
     collection = get_collection(chroma_path)
 
@@ -62,8 +52,7 @@ def retrieve(query: str, top_k: int = 3, chroma_path: str = CHROMA_DB_PATH_DEFAU
         include=["documents", "metadatas", "distances"]
     )
 
-    # Unpack ChromaDB's nested list format (it supports batch queries,
-    # hence the extra list nesting even for a single query)
+    # Unpack ChromaDB's nested list format
     retrieved = []
     for doc, meta, dist in zip(
         results["documents"][0],
@@ -82,11 +71,6 @@ def retrieve(query: str, top_k: int = 3, chroma_path: str = CHROMA_DB_PATH_DEFAU
 def format_retrieved_context(retrieved: list[dict]) -> str:
     """
     Format retrieved abstracts into a structured context block for the LLM prompt.
-
-    WHY structured formatting?
-    LLMs parse structured input more reliably than unstructured blobs.
-    Numbering the sources also makes it easier to verify whether the generated
-    answer references retrieved content (our hallucination check).
     """
     context_parts = []
     for i, item in enumerate(retrieved, start=1):
@@ -100,7 +84,7 @@ def format_retrieved_context(retrieved: list[dict]) -> str:
 
 
 if __name__ == "__main__":
-    # Quick test — run this directly to verify retrieval is working
+    # Quick test
     import os, sys
     sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 

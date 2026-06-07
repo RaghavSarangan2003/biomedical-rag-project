@@ -1,7 +1,6 @@
 """
-ingest.py — Load biomedical abstracts into a ChromaDB vector store.
+ingest.py: Load biomedical abstracts into a ChromaDB vector store.
 
-WHY THIS EXISTS:
 RAG systems need to search documents by semantic meaning, not keyword matching.
 To do that, we convert each abstract into a dense vector (embedding) that captures
 its meaning. ChromaDB stores these vectors and handles similarity search for us.
@@ -15,15 +14,12 @@ import os
 import chromadb
 from chromadb.utils import embedding_functions
 
-# --- Constants ---
+
 DATA_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "abstracts.json")
 CHROMA_DB_PATH = os.path.join(os.path.dirname(__file__), "..", "chroma_db")
 COLLECTION_NAME = "biomedical_abstracts"
 
-# WHY sentence-transformers/all-MiniLM-L6-v2?
-# It's a lightweight model (80MB) that produces high-quality sentence embeddings.
-# It runs entirely locally — no API key needed — and is fast enough on CPU.
-# The 'L6' means 6 transformer layers; small but accurate enough for retrieval tasks.
+
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 
 
@@ -38,10 +34,6 @@ def load_abstracts(path: str) -> list[dict]:
 def build_document_text(abstract: dict) -> str:
     """
     Combine title + abstract into a single string for embedding.
-
-    WHY: Embedding the title alongside the abstract improves retrieval because
-    titles often contain the key terms a user query will match against.
-    In production you might also include keywords, MeSH terms, or author info.
     """
     return f"{abstract['title']}. {abstract['abstract']}"
 
@@ -56,10 +48,8 @@ def ingest(abstracts: list[dict], chroma_path: str, collection_name: str) -> Non
     - Metadata (source, year, id — for filtering and display)
     """
     # Persistent client stores the vector database to disk
-    # so we don't re-embed every time the programme runs
     client = chromadb.PersistentClient(path=chroma_path)
 
-    # Embedding function wraps the sentence-transformers model
     # ChromaDB calls this automatically when adding or querying documents
     ef = embedding_functions.SentenceTransformerEmbeddingFunction(
         model_name=EMBEDDING_MODEL

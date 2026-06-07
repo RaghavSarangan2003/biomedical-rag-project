@@ -40,7 +40,7 @@ def run_query(query: str, verbose: bool = False) -> None:
         print("No results found in the vector store. Run with --ingest first.")
         return
 
-    # Always show what was retrieved — this is a key part of RAG transparency
+    # Show what was retrieved
     print("\n  Retrieved sources:")
     for i, item in enumerate(retrieved, 1):
         meta = item["metadata"]
@@ -115,7 +115,7 @@ def interactive_mode() -> None:
 
 def ingest_corpus() -> None:
     """Ingest (or re-ingest) the abstract corpus into ChromaDB."""
-    from ingest import load_abstracts, ingest, DATA_PATH, COLLECTION_NAME
+    from src.ingest import load_abstracts, ingest, DATA_PATH, COLLECTION_NAME
     abstracts = load_abstracts(DATA_PATH)
     ingest(abstracts, CHROMA_DB_PATH, COLLECTION_NAME)
 
