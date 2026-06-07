@@ -62,7 +62,7 @@ Answer + Similarity Scores + Grounding Report
  
 ```bash
 # Clone the repository
-git clone <repo-url>
+git clone https://github.com/RaghavSarangan2003/biomedical-rag.git
 cd biomedical-rag
  
 # Create and activate a virtual environment
